@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #111115;
+  --color-brand-secondary: #1a1a24;
+  --color-brand-accent: #d4af37; /* Gold */
+  --color-brand-accent-hover: #f1c40f;
+  --color-brand-text: #f0f0f0;
+  --color-brand-muted: #888888;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-primary text-brand-text font-sans antialiased m-0 p-0;
+  }
+}
